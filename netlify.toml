@@ -1,0 +1,5 @@
+# The Flask app (app.py) runs only locally. Netlify serves the static
+# version of the to-do list from the "static" folder.
+[build]
+  publish = "static"
+  command = ""
